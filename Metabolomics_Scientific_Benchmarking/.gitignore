@@ -1,0 +1,18 @@
+**/data/*
+**/.env
+**/.env.*
+**/*.pem
+**/*.key
+**/*.part
+**/__pycache__/
+.pytest_cache/
+.venv/
+.conda/
+.cache/
+.DS_Store
+*.rds
+*.log
+# Deposited and sample-level human tables: confirm redistribution terms before publication.
+LCMS_Metabolomics_Analysis/results/MTBLS2295_positive_areas.csv
+Stable_Isotope_Tracing/results/mass_isotopologue_distributions.csv
+Stable_Isotope_Tracing/results/sample_enrichment.csv

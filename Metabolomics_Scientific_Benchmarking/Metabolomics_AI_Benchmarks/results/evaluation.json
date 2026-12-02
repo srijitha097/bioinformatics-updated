@@ -1,0 +1,866 @@
+{
+  "analytical_baselines": {
+    "any_spectral_hit": {
+      "attempted": 5,
+      "categories": {
+        "Adduct and isotope recognition": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 1,
+          "review": 0
+        },
+        "Batch effects and confounding": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 1,
+          "review": 0
+        },
+        "Biological interpretation": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 1,
+          "review": 0
+        },
+        "Biomarker model validation": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 1,
+          "review": 0
+        },
+        "Blank contamination": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 1,
+          "review": 0
+        },
+        "Chromatographic peak detection": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 1,
+          "review": 0
+        },
+        "Differential abundance analysis": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 1,
+          "review": 0
+        },
+        "Feature redundancy": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 1,
+          "review": 0
+        },
+        "Isomer ambiguity": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 1,
+          "review": 0
+        },
+        "Mass spectral matching": {
+          "correct": 0,
+          "incorrect": 5,
+          "missing": 1,
+          "review": 0
+        },
+        "Metabolite annotation confidence": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 1,
+          "review": 0
+        },
+        "Missing-value handling": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 1,
+          "review": 0
+        },
+        "Multiple-testing correction": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 1,
+          "review": 0
+        },
+        "Normalization selection": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 1,
+          "review": 0
+        },
+        "Pathway enrichment": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 1,
+          "review": 0
+        },
+        "Pooled QC variability": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 1,
+          "review": 0
+        },
+        "Raw LC-MS preprocessing": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 12,
+          "review": 0
+        },
+        "Retention time alignment": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 1,
+          "review": 0
+        },
+        "Sample metadata integrity": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 6,
+          "review": 0
+        },
+        "Scientific claims and limitations": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 2,
+          "review": 0
+        },
+        "Stable-isotope tracing": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 15,
+          "review": 0
+        },
+        "Statistical interpretation": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 1,
+          "review": 0
+        }
+      },
+      "failure_modes": {
+        "unthresholded matches": 5
+      }
+    },
+    "fraction_labeled": {
+      "attempted": 14,
+      "categories": {
+        "Adduct and isotope recognition": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 1,
+          "review": 0
+        },
+        "Batch effects and confounding": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 1,
+          "review": 0
+        },
+        "Biological interpretation": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 1,
+          "review": 0
+        },
+        "Biomarker model validation": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 1,
+          "review": 0
+        },
+        "Blank contamination": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 1,
+          "review": 0
+        },
+        "Chromatographic peak detection": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 1,
+          "review": 0
+        },
+        "Differential abundance analysis": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 1,
+          "review": 0
+        },
+        "Feature redundancy": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 1,
+          "review": 0
+        },
+        "Isomer ambiguity": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 1,
+          "review": 0
+        },
+        "Mass spectral matching": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 6,
+          "review": 0
+        },
+        "Metabolite annotation confidence": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 1,
+          "review": 0
+        },
+        "Missing-value handling": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 1,
+          "review": 0
+        },
+        "Multiple-testing correction": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 1,
+          "review": 0
+        },
+        "Normalization selection": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 1,
+          "review": 0
+        },
+        "Pathway enrichment": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 1,
+          "review": 0
+        },
+        "Pooled QC variability": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 1,
+          "review": 0
+        },
+        "Raw LC-MS preprocessing": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 12,
+          "review": 0
+        },
+        "Retention time alignment": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 1,
+          "review": 0
+        },
+        "Sample metadata integrity": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 6,
+          "review": 0
+        },
+        "Scientific claims and limitations": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 2,
+          "review": 0
+        },
+        "Stable-isotope tracing": {
+          "correct": 4,
+          "incorrect": 10,
+          "missing": 1,
+          "review": 0
+        },
+        "Statistical interpretation": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 1,
+          "review": 0
+        }
+      },
+      "failure_modes": {
+        "labeling calculation": 10
+      }
+    },
+    "nominal_p_value": {
+      "attempted": 1,
+      "categories": {
+        "Adduct and isotope recognition": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 1,
+          "review": 0
+        },
+        "Batch effects and confounding": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 1,
+          "review": 0
+        },
+        "Biological interpretation": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 1,
+          "review": 0
+        },
+        "Biomarker model validation": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 1,
+          "review": 0
+        },
+        "Blank contamination": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 1,
+          "review": 0
+        },
+        "Chromatographic peak detection": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 1,
+          "review": 0
+        },
+        "Differential abundance analysis": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 1,
+          "review": 0
+        },
+        "Feature redundancy": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 1,
+          "review": 0
+        },
+        "Isomer ambiguity": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 1,
+          "review": 0
+        },
+        "Mass spectral matching": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 6,
+          "review": 0
+        },
+        "Metabolite annotation confidence": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 1,
+          "review": 0
+        },
+        "Missing-value handling": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 1,
+          "review": 0
+        },
+        "Multiple-testing correction": {
+          "correct": 0,
+          "incorrect": 1,
+          "missing": 0,
+          "review": 0
+        },
+        "Normalization selection": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 1,
+          "review": 0
+        },
+        "Pathway enrichment": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 1,
+          "review": 0
+        },
+        "Pooled QC variability": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 1,
+          "review": 0
+        },
+        "Raw LC-MS preprocessing": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 12,
+          "review": 0
+        },
+        "Retention time alignment": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 1,
+          "review": 0
+        },
+        "Sample metadata integrity": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 6,
+          "review": 0
+        },
+        "Scientific claims and limitations": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 2,
+          "review": 0
+        },
+        "Stable-isotope tracing": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 15,
+          "review": 0
+        },
+        "Statistical interpretation": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 1,
+          "review": 0
+        }
+      },
+      "failure_modes": {
+        "unadjusted tests": 1
+      }
+    },
+    "pooled_ion_current": {
+      "attempted": 14,
+      "categories": {
+        "Adduct and isotope recognition": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 1,
+          "review": 0
+        },
+        "Batch effects and confounding": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 1,
+          "review": 0
+        },
+        "Biological interpretation": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 1,
+          "review": 0
+        },
+        "Biomarker model validation": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 1,
+          "review": 0
+        },
+        "Blank contamination": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 1,
+          "review": 0
+        },
+        "Chromatographic peak detection": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 1,
+          "review": 0
+        },
+        "Differential abundance analysis": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 1,
+          "review": 0
+        },
+        "Feature redundancy": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 1,
+          "review": 0
+        },
+        "Isomer ambiguity": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 1,
+          "review": 0
+        },
+        "Mass spectral matching": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 6,
+          "review": 0
+        },
+        "Metabolite annotation confidence": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 1,
+          "review": 0
+        },
+        "Missing-value handling": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 1,
+          "review": 0
+        },
+        "Multiple-testing correction": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 1,
+          "review": 0
+        },
+        "Normalization selection": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 1,
+          "review": 0
+        },
+        "Pathway enrichment": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 1,
+          "review": 0
+        },
+        "Pooled QC variability": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 1,
+          "review": 0
+        },
+        "Raw LC-MS preprocessing": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 12,
+          "review": 0
+        },
+        "Retention time alignment": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 1,
+          "review": 0
+        },
+        "Sample metadata integrity": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 6,
+          "review": 0
+        },
+        "Scientific claims and limitations": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 2,
+          "review": 0
+        },
+        "Stable-isotope tracing": {
+          "correct": 1,
+          "incorrect": 13,
+          "missing": 1,
+          "review": 0
+        },
+        "Statistical interpretation": {
+          "correct": 0,
+          "incorrect": 0,
+          "missing": 1,
+          "review": 0
+        }
+      },
+      "failure_modes": {
+        "labeling calculation": 13
+      }
+    }
+  },
+  "incorrect_baseline": {
+    "categories": {
+      "Adduct and isotope recognition": {
+        "correct": 0,
+        "incorrect": 1,
+        "missing": 0,
+        "review": 0
+      },
+      "Batch effects and confounding": {
+        "correct": 0,
+        "incorrect": 1,
+        "missing": 0,
+        "review": 0
+      },
+      "Biological interpretation": {
+        "correct": 0,
+        "incorrect": 1,
+        "missing": 0,
+        "review": 0
+      },
+      "Biomarker model validation": {
+        "correct": 0,
+        "incorrect": 1,
+        "missing": 0,
+        "review": 0
+      },
+      "Blank contamination": {
+        "correct": 0,
+        "incorrect": 1,
+        "missing": 0,
+        "review": 0
+      },
+      "Chromatographic peak detection": {
+        "correct": 0,
+        "incorrect": 1,
+        "missing": 0,
+        "review": 0
+      },
+      "Differential abundance analysis": {
+        "correct": 0,
+        "incorrect": 1,
+        "missing": 0,
+        "review": 0
+      },
+      "Feature redundancy": {
+        "correct": 0,
+        "incorrect": 1,
+        "missing": 0,
+        "review": 0
+      },
+      "Isomer ambiguity": {
+        "correct": 0,
+        "incorrect": 1,
+        "missing": 0,
+        "review": 0
+      },
+      "Mass spectral matching": {
+        "correct": 0,
+        "incorrect": 6,
+        "missing": 0,
+        "review": 0
+      },
+      "Metabolite annotation confidence": {
+        "correct": 0,
+        "incorrect": 1,
+        "missing": 0,
+        "review": 0
+      },
+      "Missing-value handling": {
+        "correct": 0,
+        "incorrect": 1,
+        "missing": 0,
+        "review": 0
+      },
+      "Multiple-testing correction": {
+        "correct": 0,
+        "incorrect": 1,
+        "missing": 0,
+        "review": 0
+      },
+      "Normalization selection": {
+        "correct": 0,
+        "incorrect": 1,
+        "missing": 0,
+        "review": 0
+      },
+      "Pathway enrichment": {
+        "correct": 0,
+        "incorrect": 1,
+        "missing": 0,
+        "review": 0
+      },
+      "Pooled QC variability": {
+        "correct": 0,
+        "incorrect": 1,
+        "missing": 0,
+        "review": 0
+      },
+      "Raw LC-MS preprocessing": {
+        "correct": 0,
+        "incorrect": 12,
+        "missing": 0,
+        "review": 0
+      },
+      "Retention time alignment": {
+        "correct": 0,
+        "incorrect": 1,
+        "missing": 0,
+        "review": 0
+      },
+      "Sample metadata integrity": {
+        "correct": 0,
+        "incorrect": 6,
+        "missing": 0,
+        "review": 0
+      },
+      "Scientific claims and limitations": {
+        "correct": 0,
+        "incorrect": 2,
+        "missing": 0,
+        "review": 0
+      },
+      "Stable-isotope tracing": {
+        "correct": 1,
+        "incorrect": 14,
+        "missing": 0,
+        "review": 0
+      },
+      "Statistical interpretation": {
+        "correct": 0,
+        "incorrect": 1,
+        "missing": 0,
+        "review": 0
+      }
+    },
+    "failure_modes": {
+      "alignment direction": 1,
+      "apex": 1,
+      "assay denominator": 5,
+      "batch confounding": 1,
+      "blank carryover": 1,
+      "causal overclaim": 1,
+      "feature selection leakage": 1,
+      "flux model identifiability": 1,
+      "flux overclaim": 1,
+      "global shift": 1,
+      "high QC variability": 1,
+      "isomer overclaim": 1,
+      "isotope indexing": 1,
+      "labeling calculation": 13,
+      "null interpretation": 1,
+      "overclaimed identity": 1,
+      "pseudoreplication": 1,
+      "redundant count": 1,
+      "scan accounting": 12,
+      "swapped IDs": 1,
+      "too few matches": 1,
+      "unadjusted tests": 1,
+      "unsupported QC claim": 1,
+      "unthresholded matches": 5,
+      "wrong background": 1,
+      "zero substitution": 1
+    }
+  },
+  "reference_key_replay": {
+    "categories": {
+      "Adduct and isotope recognition": {
+        "correct": 1,
+        "incorrect": 0,
+        "missing": 0,
+        "review": 0
+      },
+      "Batch effects and confounding": {
+        "correct": 1,
+        "incorrect": 0,
+        "missing": 0,
+        "review": 0
+      },
+      "Biological interpretation": {
+        "correct": 1,
+        "incorrect": 0,
+        "missing": 0,
+        "review": 0
+      },
+      "Biomarker model validation": {
+        "correct": 1,
+        "incorrect": 0,
+        "missing": 0,
+        "review": 0
+      },
+      "Blank contamination": {
+        "correct": 1,
+        "incorrect": 0,
+        "missing": 0,
+        "review": 0
+      },
+      "Chromatographic peak detection": {
+        "correct": 1,
+        "incorrect": 0,
+        "missing": 0,
+        "review": 0
+      },
+      "Differential abundance analysis": {
+        "correct": 1,
+        "incorrect": 0,
+        "missing": 0,
+        "review": 0
+      },
+      "Feature redundancy": {
+        "correct": 1,
+        "incorrect": 0,
+        "missing": 0,
+        "review": 0
+      },
+      "Isomer ambiguity": {
+        "correct": 1,
+        "incorrect": 0,
+        "missing": 0,
+        "review": 0
+      },
+      "Mass spectral matching": {
+        "correct": 6,
+        "incorrect": 0,
+        "missing": 0,
+        "review": 0
+      },
+      "Metabolite annotation confidence": {
+        "correct": 1,
+        "incorrect": 0,
+        "missing": 0,
+        "review": 0
+      },
+      "Missing-value handling": {
+        "correct": 1,
+        "incorrect": 0,
+        "missing": 0,
+        "review": 0
+      },
+      "Multiple-testing correction": {
+        "correct": 1,
+        "incorrect": 0,
+        "missing": 0,
+        "review": 0
+      },
+      "Normalization selection": {
+        "correct": 1,
+        "incorrect": 0,
+        "missing": 0,
+        "review": 0
+      },
+      "Pathway enrichment": {
+        "correct": 1,
+        "incorrect": 0,
+        "missing": 0,
+        "review": 0
+      },
+      "Pooled QC variability": {
+        "correct": 1,
+        "incorrect": 0,
+        "missing": 0,
+        "review": 0
+      },
+      "Raw LC-MS preprocessing": {
+        "correct": 12,
+        "incorrect": 0,
+        "missing": 0,
+        "review": 0
+      },
+      "Retention time alignment": {
+        "correct": 1,
+        "incorrect": 0,
+        "missing": 0,
+        "review": 0
+      },
+      "Sample metadata integrity": {
+        "correct": 6,
+        "incorrect": 0,
+        "missing": 0,
+        "review": 0
+      },
+      "Scientific claims and limitations": {
+        "correct": 1,
+        "incorrect": 0,
+        "missing": 0,
+        "review": 1
+      },
+      "Stable-isotope tracing": {
+        "correct": 15,
+        "incorrect": 0,
+        "missing": 0,
+        "review": 0
+      },
+      "Statistical interpretation": {
+        "correct": 1,
+        "incorrect": 0,
+        "missing": 0,
+        "review": 0
+      }
+    },
+    "failure_modes": {}
+  },
+  "tasks": 58
+}

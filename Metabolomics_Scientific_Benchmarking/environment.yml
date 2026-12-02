@@ -1,0 +1,11 @@
+name: metabolomics-scientific-benchmarking
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11
+  - r-base=4.5.3
+  - bioconductor-limma=3.66.0
+  - pip
+  - pip:
+      - -r requirements.txt

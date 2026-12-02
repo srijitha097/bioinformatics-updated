@@ -1,0 +1,31 @@
+study,hours,pathway,eligible_background,eligible_pathway,selected,selected_pathway,p,status
+ST004492,1,Glycolysis,0,0,0,0,,no nontrivial enrichment test
+ST004492,1,PPP,0,0,0,0,,no nontrivial enrichment test
+ST004492,1,Lactate branch,0,0,0,0,,no nontrivial enrichment test
+ST004492,2,Glycolysis,0,0,0,0,,no nontrivial enrichment test
+ST004492,2,PPP,0,0,0,0,,no nontrivial enrichment test
+ST004492,2,Lactate branch,0,0,0,0,,no nontrivial enrichment test
+ST004492,4,Glycolysis,0,0,0,0,,no nontrivial enrichment test
+ST004492,4,PPP,0,0,0,0,,no nontrivial enrichment test
+ST004492,4,Lactate branch,0,0,0,0,,no nontrivial enrichment test
+ST004492,8,Glycolysis,1,0,0,0,,no nontrivial enrichment test
+ST004492,8,PPP,1,0,0,0,,no nontrivial enrichment test
+ST004492,8,Lactate branch,1,1,0,0,,no nontrivial enrichment test
+ST004492,24,Glycolysis,0,0,0,0,,no nontrivial enrichment test
+ST004492,24,PPP,0,0,0,0,,no nontrivial enrichment test
+ST004492,24,Lactate branch,0,0,0,0,,no nontrivial enrichment test
+ST004494,1,Glycolysis,14,8,0,0,,no nontrivial enrichment test
+ST004494,1,PPP,14,6,0,0,,no nontrivial enrichment test
+ST004494,1,Lactate branch,14,1,0,0,,no nontrivial enrichment test
+ST004494,2,Glycolysis,14,8,0,0,,no nontrivial enrichment test
+ST004494,2,PPP,14,6,0,0,,no nontrivial enrichment test
+ST004494,2,Lactate branch,14,1,0,0,,no nontrivial enrichment test
+ST004494,4,Glycolysis,13,8,0,0,,no nontrivial enrichment test
+ST004494,4,PPP,13,5,0,0,,no nontrivial enrichment test
+ST004494,4,Lactate branch,13,1,0,0,,no nontrivial enrichment test
+ST004494,8,Glycolysis,14,8,0,0,,no nontrivial enrichment test
+ST004494,8,PPP,14,6,0,0,,no nontrivial enrichment test
+ST004494,8,Lactate branch,14,1,0,0,,no nontrivial enrichment test
+ST004494,24,Glycolysis,14,8,0,0,,no nontrivial enrichment test
+ST004494,24,PPP,14,6,0,0,,no nontrivial enrichment test
+ST004494,24,Lactate branch,14,1,0,0,,no nontrivial enrichment test

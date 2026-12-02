@@ -1,0 +1,11 @@
+name: metabolomics-xcms
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - r-base=4.4.3
+  - bioconductor-xcms=4.4.0
+  - bioconductor-spectra=1.16.0
+  - bioconductor-msexperiment=1.8.0
+  - bioconductor-mzr=2.40.0
+  - bioconductor-limma=3.62.1
