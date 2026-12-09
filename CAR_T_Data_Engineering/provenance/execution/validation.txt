@@ -3,3 +3,6 @@ Cohort output validation: 9 passed, 1 warning in 11.16s
 Warning: AnnData marks Awkward Array support as experimental.
 Pilot reproduction used a separate Nextflow run without -resume.
 SQLite sample, clone and cluster queries executed successfully.
+Docker pilot (2026-12-09): VERIFY and ANALYZE completed with exit code 0.
+All 16 native and Docker pilot aggregate metrics matched exactly.
+Live Streamlit dashboard validation completed in a local browser.

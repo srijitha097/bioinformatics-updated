@@ -6,7 +6,7 @@ The analysis uses 20 matched RNA–TCR sample pairs across 40 GEO accessions. Gu
 
 ## Validated execution
 
-| Metric | Matched pilot | Full cohort |
+| Metric | Native pilot | Native full cohort |
 | --- | ---: | ---: |
 | RNA–TCR sample pairs | 1 | 20 |
 | Deposited RNA cells | 3,019 | 52,499 |
@@ -24,6 +24,8 @@ Across the full cohort, 92.9% of deposited RNA cells passed QC. Of the retained 
 All 20 sample rows were complete across the 10 metadata fields in the sample schema. All 48,796 retained cells had patient, visit, CAR fraction, both GEO accessions, and the depositor-derived T-cell annotation, mapped to `CL:0000084` in the 2026-11-13 Cell Ontology release. The 10,480 retained cells without a barcode match have null clonotype IDs.
 
 The cohort preserves 33,538 expression features, 45,856,739 nonzero entries, and 121,359,783 deposited UMI counts among retained barcodes. Nextflow completed both tasks for each run. The cohort analysis task took 38.9 seconds in the saved trace. See [aggregate metrics](provenance/execution/cohort_metrics.json), [per-sample QC](provenance/execution/cohort_sample_qc.csv), and the [Nextflow trace](provenance/execution/cohort_trace.tsv).
+
+The Docker profile processed the single-sample pilot (`patient1_ip_neg`). Both Nextflow tasks, `VERIFY` and `ANALYZE`, completed successfully. All 16 aggregate metrics matched the native pilot exactly. [Pilot comparison](provenance/execution/native_docker_pilot_comparison.md) · [Docker trace](provenance/execution/docker_pilot_20261209_114347.tsv)
 
 ### Figures
 
@@ -96,9 +98,9 @@ CART_RESULTS="$PWD/results/full/outputs" python -m streamlit run dashboard/app.p
 sqlite3 -header -column results/full/outputs/metadata.sqlite < database/queries.sql
 ```
 
-Streamlit rendering and sample selection were validated with AppTest. The live-server attempt was blocked by the managed workspace’s localhost socket policy.
+Streamlit rendering and sample selection passed AppTest. The live dashboard was also opened and exercised in a local browser.
 
-The Docker profile uses a locally built image. The build was blocked by Docker socket permission in the execution environment. Its Linux runtime remains unverified.
+The Docker profile uses the locally built `cart-engineering:1` image. Nextflow mounts the workflow inputs using its standard Docker configuration.
 
 ```bash
 docker build -f containers/Dockerfile -t cart-engineering:1 .
@@ -112,6 +114,7 @@ nextflow -c workflows/nextflow.config run workflows/main.nf \
 - **Scanpy.** Retain barcodes with at least 200 detected genes and at most 20% mitochondrial counts. Preserve the deposited integer counts for retained cells. Use total-count normalization to 10,000, log1p, 2,000 highly variable genes, up to 30 PCs, a 15-neighbor graph, Leiden resolution 0.7, and UMAP. Cohort HVGs are selected with sample-aware ranking. The cohort graph uses approximate sparse nearest neighbors.
 - **Annotation.** The GEO depositor’s broad T-cell annotation is mapped to active Cell Ontology term `CL:0000084` and attached to retained cells with the annotation method. Leiden partitions are exploratory. Fine-grained subtype inference and reference or marker validation were outside this run.
 - **Scirpy.** Within each sample, match exact barcodes to the deposited high-confidence cell contigs. Index productive chains with an amino acid junction, run chain QC, and call exact nucleotide CDR3 clonotypes by receptor subtype using primary chains and both receptor arms where present. Clone IDs are comparable only within a sample. Expansion is at least two retained cells. Shannon diversity uses natural logarithms among clonotyped cells. Exact barcode matches can lack a clonotype.
+
 ## Scientific and technical limitations
 
 - GEO documents upstream Cell Ranger v3.1.0 and hg38. This workflow starts from deposited Cell Ranger count matrices and filtered contig annotations. Local Cell Ranger alignment, FASTQ processing, doublet/ambient RNA correction, batch correction, cross-sample clone tracking, and clinical outcome or AI model validation were outside the executed workflow. Patient-level splits would be needed for downstream predictive evaluation. Scirpy reports the deposited `Multi` locus as nonstandard, and AnnData labels its Awkward AIRR encoding experimental.
