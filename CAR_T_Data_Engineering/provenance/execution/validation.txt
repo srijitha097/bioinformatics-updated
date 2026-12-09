@@ -1,0 +1,5 @@
+Pilot output validation: 9 passed, 1 warning in 3.60s
+Cohort output validation: 9 passed, 1 warning in 11.16s
+Warning: AnnData marks Awkward Array support as experimental.
+Pilot reproduction used a separate Nextflow run without -resume.
+SQLite sample, clone and cluster queries executed successfully.

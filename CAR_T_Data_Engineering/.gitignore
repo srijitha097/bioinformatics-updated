@@ -1,0 +1,15 @@
+/data/
+/results/
+/logs/
+/work/
+/.nextflow*
+__pycache__/
+.pytest_cache/
+.DS_Store
+.env
+.env.*
+*.pem
+*.key
+.venv/
+/venv/
+/*.publish.patch

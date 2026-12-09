@@ -1,0 +1,10 @@
+{
+  "min_genes": 200,
+  "max_mito_pct": 20,
+  "normalization_target": 10000,
+  "hvg_count": 2000,
+  "n_pcs": 30,
+  "n_neighbors": 15,
+  "leiden_resolution": 0.7,
+  "random_seed": 42
+}

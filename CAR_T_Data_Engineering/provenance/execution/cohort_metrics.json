@@ -1,0 +1,18 @@
+{
+  "samples": 20,
+  "patients": 5,
+  "features": 33538,
+  "clusters": 14,
+  "counts_nnz": 45856739,
+  "counts_sum": 121359783,
+  "rna_input_cells": 52499,
+  "tcr_input_cells": 40143,
+  "matched_before_qc": 38671,
+  "retained_cells": 48796,
+  "tcr_matched_cells": 38316,
+  "paired_ab_cells": 26184,
+  "clonal_cells": 38316,
+  "clonotypes": 32259,
+  "expanded_clonotypes": 1344,
+  "largest_sample_local_clone": 165
+}

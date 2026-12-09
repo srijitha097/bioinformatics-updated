@@ -1,0 +1,3 @@
+task_id	hash	name	status	exit	cpus	memory	duration	realtime	peak_rss	peak_vmem
+1	70/06f3c0	VERIFY	COMPLETED	0	1	1 GB	320ms	286ms	-	-
+2	12/a3e9df	ANALYZE	COMPLETED	0	4	10 GB	38.9s	38.9s	-	-

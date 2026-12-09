@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "completed_utc": "2026-12-09T19:15:28.347201+00:00",
+  "source": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE235760",
+  "ontology": {
+    "id": "CL:0000084",
+    "label": "T cell",
+    "version": "releases/2026-11-13",
+    "iri": "http://purl.obolibrary.org/obo/CL_0000084"
+  },
+  "selected_samples": [
+    "patient1_ip_neg",
+    "patient1_ip_pos",
+    "patient1_peak_neg",
+    "patient1_peak_pos",
+    "patient2_ip_neg",
+    "patient2_ip_pos",
+    "patient2_peak_neg",
+    "patient2_peak_pos",
+    "patient3_ip_neg",
+    "patient3_ip_pos",
+    "patient3_peak_neg",
+    "patient3_peak_pos",
+    "patient4_ip_neg",
+    "patient4_ip_pos",
+    "patient4_peak_neg",
+    "patient4_peak_pos",
+    "patient5_ip_neg",
+    "patient5_ip_pos",
+    "patient5_peak_neg",
+    "patient5_peak_pos"
+  ],
+  "config": {
+    "min_genes": 200,
+    "max_mito_pct": 20,
+    "normalization_target": 10000,
+    "hvg_count": 2000,
+    "n_pcs": 30,
+    "n_neighbors": 15,
+    "leiden_resolution": 0.7,
+    "random_seed": 42
+  },
+  "python": "3.11.18",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "packages": {
+    "scanpy": "1.11.5",
+    "scirpy": "0.22.5",
+    "anndata": "0.12.19",
+    "pandas": "2.3.3",
+    "scipy": "1.17.1",
+    "numpy": "2.4.6",
+    "pyarrow": "26.0.1",
+    "igraph": "1.0.0"
+  },
+  "code_sha256": {
+    "scripts/ingest.py": "0e75eb0b7970bb912f0dcb8d487f3d25efeb221af1b4ac1b938a32667cdd9ade",
+    "scripts/analyze.py": "4f57dd2448159cc0c477cfe95f663e254244226e00231f8aef398825b2592bca",
+    "database/schema.sql": "1d414a9897ebd0095b2efbf4231c18a9a51d496585d5427b6f54fc76cef8f1b3",
+    "workflows/main.nf": "a01836e9c896874a04a3d13d5f294f2b3f54b592aebde4aee86dc2a4246c3508",
+    "workflows/nextflow.config": "9c27b7a17e6244ef7092a80d4f98b4feaf7c184fbf5f3235a180210ae734ec70"
+  },
+  "artifacts_sha256": {
+    "airr/patient1_ip_neg.h5ad": "8238ce5913db3f6588c2dc38f19f0f1862cf75d9c9dff69dd460bdd867a27efb",
+    "airr/patient1_ip_pos.h5ad": "5b82f92d42a7d2f1aba9664affccf8ee46eac0c34b1afac7cffae91c5ba38e92",
+    "airr/patient1_peak_neg.h5ad": "4678196e5950ece4c7444fe9b4db1a7efe2564a8772039004a8fe75a119badf5",
+    "airr/patient1_peak_pos.h5ad": "d127cc31c9264c693ac45a405184f3027f6ba6fa88e746eea180d01339d9d684",
+    "airr/patient2_ip_neg.h5ad": "8988c18c7d8e54a8f68dc9edaa4e8c72136e598deb687b3755707bf9a862f507",
+    "airr/patient2_ip_pos.h5ad": "cbee04230d9ecef3d5152bbd7b102203f45040d580c44bb130b3de061df44c9e",
+    "airr/patient2_peak_neg.h5ad": "1f4b3d65f6e138d1a67d71ac044b9168f12949787a8755b4015e23d33a55d8fb",
+    "airr/patient2_peak_pos.h5ad": "66f4b7b35d6c32c33293089fc8b39c35cf6ff4e9ce30a7c5e3003164228290cf",
+    "airr/patient3_ip_neg.h5ad": "4d5fdd68e31ae8cbd2954f882c3124e37f52d2e827ce673d209dbf8079443f50",
+    "airr/patient3_ip_pos.h5ad": "0271502aebc0747d3c8184b1b71b4f166b7e5dcf83d3d6377eb4f00bbd47d055",
+    "airr/patient3_peak_neg.h5ad": "58a37037a466656a6ca62dd8089a986069d8dfbcc28383fd50f1ca60715e0cf5",
+    "airr/patient3_peak_pos.h5ad": "5ee2972d8a04f628d06dab1be75d96291dd0ae4149ac6ce009990fdc90e7b066",
+    "airr/patient4_ip_neg.h5ad": "449f8a454f51a1ed6d461d90f45f6bd7cdcabe91beee20588153c6b3ea5cbb1a",
+    "airr/patient4_ip_pos.h5ad": "02c0563ed6988469c42a9c8198d832aecc8aecf4733ff564d3e0bf04b1e30afb",
+    "airr/patient4_peak_neg.h5ad": "ba033f579fe1f92b2702a1d6d8f4e2cbdb4395070f4fd0d3d34badbc849d179a",
+    "airr/patient4_peak_pos.h5ad": "a54590cff2c5f8082e39d7ab92d1707a7995df608013c4d804b301b2cc616f86",
+    "airr/patient5_ip_neg.h5ad": "13dc097f0f90ceee1a9df65e905213ee128e5d4e5bf5b26e186213b7c37b9c8b",
+    "airr/patient5_ip_pos.h5ad": "4edd8269ca0e1de54bb89925b45ebd955566da1134bc9e87c368e174711bf777",
+    "airr/patient5_peak_neg.h5ad": "9b0f57f9d39dde8c0cab7cb52845d68862b35c941d5288fec4a65b22d72508fd",
+    "airr/patient5_peak_pos.h5ad": "ff423678c2680c4c49f83f218daf07d556339b9369efbbbbd3db33ceae014f9e",
+    "cells.parquet": "04c95d8524020f5e0a113ff151db79a3bee358ac634b58d0e3530575c8f36dfe",
+    "clonotypes.parquet": "2eec88a733cff2f9f359b5c76a45ad089a105b277f0cd8875677db6ebcb655fd",
+    "expression.h5ad": "ce7d7025a0b2d043331d5506f3c2c0687ba93d6b6b6015c5ccb0cc72a3375049",
+    "features.parquet": "0bb00f248dfcd0315d9779930a19b394d8d5010bdb2d8abbb279237c2ce27e31",
+    "metadata.sqlite": "3d0990bb6fb76c137459827eeba3edf08cbe18f7efae6e78b2f37a528f7c0175",
+    "metrics.json": "f8bf9aaf9afa85811d7c619f8f222a3c524ecfaa9dc991d00f97693db649683e",
+    "sample_qc.csv": "aa70306f677c46289a33e0923d6f895f4d9a3adbcb1b7abbbca9357b1b7a8cc1",
+    "sample_qc.png": "694cff1fa57010d2c951604b1c120e11d82455c405d26c4f215e9e292d0140c4",
+    "samples.parquet": "f09d02a8e80788b422b8022b78889e8c5addcf9f6c457fd40a05372671e0d220",
+    "umap.png": "d3e9d9004a3b8e2750349468edf0e04d9a3e4b6d62f844a0bf01451bedc48551",
+    "verified_inputs.json": "aba7d08efe8fc9de360a17fb8f7e3139bc6c5bf458ea39b345a21e2bb2da7369"
+  },
+  "lineage": [
+    {
+      "stage": "verify",
+      "input": "GEO archive, GEO SOFT, extracted files, Cell Ontology",
+      "output": "verified_inputs.json"
+    },
+    {
+      "stage": "qc",
+      "input": "deposited count matrix and verified GEO sample pairs",
+      "output": "retained integer counts and sample_qc.csv"
+    },
+    {
+      "stage": "integrate",
+      "input": "retained RNA cells and deposited contigs by sample",
+      "output": "airr/*.h5ad and sample-local clonotypes"
+    },
+    {
+      "stage": "cluster and export",
+      "input": "QC-filtered counts, annotations and clonotypes",
+      "output": "expression.h5ad, Parquet, SQLite, metrics and figures"
+    }
+  ]
+}
