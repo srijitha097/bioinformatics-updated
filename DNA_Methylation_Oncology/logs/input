@@ -1,0 +1,6 @@
+data/raw/GSE66836_series_matrix.txt.gz: OK
+tissue  Normal  Tumor
+gender               
+Female      10     91
+Male         9     73
+(456946, 183) 0.0006593228 0.99688274 0

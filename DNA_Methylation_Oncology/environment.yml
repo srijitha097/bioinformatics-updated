@@ -1,0 +1,9 @@
+name: lung450
+channels: [conda-forge, bioconda]
+dependencies:
+  - python=3.11
+  - r-base=4.5
+  - bioconductor-limma=3.66
+  - pip
+  - pip:
+    - -r requirements.txt
