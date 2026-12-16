@@ -1,0 +1,15 @@
+test_alignment (test_analysis.Analysis.test_alignment) ... ok
+test_dispersion (test_analysis.Analysis.test_dispersion) ... ok
+test_imputation (test_analysis.Analysis.test_imputation) ... ok
+test_integration (test_analysis.Analysis.test_integration) ... ok
+test_metrics (test_analysis.Analysis.test_metrics) ... ok
+test_mixture (test_analysis.Analysis.test_mixture) ... ok
+test_partition (test_analysis.Analysis.test_partition) ... ok
+test_range (test_analysis.Analysis.test_range) ... ok
+test_recovery_bounds (test_analysis.Analysis.test_recovery_bounds) ... ok
+test_rng (test_analysis.Analysis.test_rng) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.126s
+
+OK

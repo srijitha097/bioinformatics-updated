@@ -1,0 +1,12 @@
+data/raw/
+data/processed/*.pkl
+results/pilot/
+results/qc/*.bin
+results/qc/retained.txt
+*.pyc
+__pycache__/
+.DS_Store
+.env*
+.venv/
+.conda/
+*.pem
